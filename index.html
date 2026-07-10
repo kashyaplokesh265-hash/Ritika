@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorry Ritika ❤️</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:linear-gradient(135deg,#ff758c,#ff7eb3);
+overflow:hidden;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:20px;
+text-align:center;
+width:90%;
+max-width:500px;
+box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+h1{
+color:#ff2d55;
+}
+
+p{
+font-size:18px;
+color:#444;
+line-height:1.7;
+}
+
+button{
+padding:12px 25px;
+font-size:18px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+margin:10px;
+transition:.3s;
+}
+
+#yesBtn{
+background:#28a745;
+color:white;
+}
+
+#noBtn{
+background:#ff3b30;
+color:white;
+position:absolute;
+}
+
+#message{
+display:none;
+margin-top:20px;
+font-size:24px;
+color:#ff2d55;
+font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h1>💖 Sorry Ritika 💖</h1>
+
+<p>
+Dear Ritika ❤️<br><br>
+Mujhse jo bhi galti hui uske liye main dil se maafi maangta hoon.<br>
+Please mujhe ek mauka aur de do. 🙏
+</p>
+
+<h2>Will You Forgive Me? 🥺</h2>
+
+<button id="yesBtn" onclick="yesClicked()">❤️ Yes</button>
+<button id="noBtn">💔 No</button>
+
+<div id="message">
+🥹 Thank You Ritika ❤️<br>
+You made my day! 🌹
+</div>
+
+</div>
+
+<script>
+
+const noBtn=document.getElementById("noBtn");
+
+function moveButton(){
+
+const x=Math.random()*(window.innerWidth-120);
+const y=Math.random()*(window.innerHeight-70);
+
+noBtn.style.left=x+"px";
+noBtn.style.top=y+"px";
+
+}
+
+noBtn.addEventListener("mouseover",moveButton);
+noBtn.addEventListener("click",moveButton);
+
+function yesClicked(){
+
+document.getElementById("message").style.display="block";
+
+alert("❤️ Thank You Ritika ❤️\nI Promise I'll Never Hurt You Again 🌹");
+
+}
+
+</script>
+
+</body>
+</html>
